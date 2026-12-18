@@ -1,0 +1,6 @@
+{
+  "name": "Esquires Coffee Karachi",
+  "description": "Online ordering for Esquires Coffee Karachi — specialty coffee, breakfast, sandwiches, desserts, and beverages with delivery and pickup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
